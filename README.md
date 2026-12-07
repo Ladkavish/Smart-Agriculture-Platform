@@ -16,6 +16,23 @@ Smart Agriculture Platform is an AI-powered web application designed to make agr
 
 It combines a modern React frontend, a Node.js and Express backend, and Google's Gemini AI to provide intelligent agricultural assistance through an interactive interface.
 
+## 📸 Application Screenshots
+
+### Dashboard
+![Smart Agriculture Dashboard](screenshots/dashboard.png)
+
+### Crop Recommendation
+![Crop Recommendation](screenshots/crop_advisory.png)
+
+### Plant Disease Detection
+![Disease Detection](screenshots/disease_detection_module.png)
+
+### Weather Insights
+![Weather Insights](screenshots/weather_forecast.png)
+
+### AI Farming Assistant
+![AI Farming Assistant](screenshots/ai-assistant.png)
+
 ## ✨ Key Features
 
 - 🌾 **Crop Recommendations** – AI-assisted crop suggestions based on agricultural inputs.
