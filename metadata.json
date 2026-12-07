@@ -1,0 +1,10 @@
+{
+  "name": "Smart Agriculture Platform",
+  "description": "Empowering growers with crop guidance, weather analytics, farmer support systems, local marketplace, and Gemini-powered assistance and diagnostic intelligence.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  /* Additional Figma Glow Themes */
+  --color-brand-green: #34d399;
+  --color-brand-emerald: #10b981;
+  --color-brand-accent: #059669;
+}
+
+/* Base style resets to match Figma prototypes */
+body {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Glassmorphism Classes */
+.figma-glass {
+  background: rgba(18, 24, 18, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.figma-glass-emerald {
+  background: rgba(16, 185, 129, 0.06);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(16, 185, 129, 0.15);
+}
+
+.figma-glass-amber {
+  background: rgba(245, 158, 11, 0.04);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(245, 158, 11, 0.1);
+}
+
+.figma-shadow {
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.7);
+}
+
+.figma-glow-text {
+  text-shadow: 0 0 12px rgba(16, 185, 129, 0.4);
+}
+
+/* ==========================================
+   DAY / LIGHT THEME STYLINGS & OVERRIDES 
+   ========================================== */
+.theme-day {
+  --bg-app: #f4f6f4;
+  --bg-card: #ffffff;
+  --bg-card-hover: #eaf1ea;
+  --bg-subtle: #edf0ed;
+  --border-color: rgba(0, 0, 0, 0.08);
+  --border-color-subtle: rgba(0, 0, 0, 0.04);
+  --text-primary: #121a12;
+  --text-secondary: #3f4e3f;
+  --text-muted: #5c6c5c;
+  --text-white: #0a110a;
+}
+
+.theme-day {
+  background-color: var(--bg-app) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Background panel overrides */
+.theme-day .bg-zinc-950\/40,
+.theme-day .bg-\[\#121812\],
+.theme-day .bg-white\/\[0\.02\],
+.theme-day .bg-white\/\[0\.01\],
+.theme-day .bg-black\/40,
+.theme-day .bg-black\/30,
+.theme-day .bg-black\/20,
+.theme-day .bg-emerald-950\/30,
+.theme-day .bg-[#121812]/50,
+.theme-day .bg-white\/\[0\.04\],
+.theme-day .bg-white\/\[0\.03\],
+.theme-day .bg-white\/\[0\.04\],
+.theme-day .bg-emerald-500\/5 {
+  background-color: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+}
+
+.theme-day .hover\:bg-white\/\[0\.01\]:hover,
+.theme-day .hover\:bg-white\/\[0\.02\]:hover,
+.theme-day .hover\:bg-white\/\[0\.03\]:hover,
+.theme-day .hover\:bg-white\/\[0\.04\]:hover,
+.theme-day .hover\:bg-white\/\[0\.08\]:hover {
+  background-color: var(--bg-card-hover) !important;
+}
+
+/* Custom inputs, buttons, ranges, selects and form controls */
+.theme-day select,
+.theme-day input,
+.theme-day textarea {
+  background-color: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.theme-day select:focus,
+.theme-day input:focus,
+.theme-day textarea:focus {
+  border-color: #10b981 !important;
+}
+
+/* Aside container override */
+.theme-day aside {
+  background-color: #e6eae6 !important;
+  border-color: var(--border-color) !important;
+}
+
+.theme-day aside button {
+  color: var(--text-secondary) !important;
+}
+
+.theme-day aside button:hover {
+  background-color: rgba(0, 0, 0, 0.03) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Active sidebar item styles */
+.theme-day aside button.bg-emerald-500\/10 {
+  background-color: #10b981 !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+}
+
+.theme-day aside button.bg-emerald-500\/10 svg {
+  color: #ffffff !important;
+}
+
+/* Text color overrides */
+.theme-day .text-white {
+  color: var(--text-primary) !important;
+}
+
+.theme-day .text-zinc-300,
+.theme-day .text-zinc-400,
+.theme-day .text-zinc-500,
+.theme-day .text-\[\#A0AFA0\],
+.theme-day .text-neutral-500 {
+  color: var(--text-secondary) !important;
+}
+
+/* Specific text/accent adjustments */
+.theme-day .text-emerald-400,
+.theme-day .text-\[\#4ADE80\] {
+  color: #047857 !important; /* Rich visible green for daylight */
+}
+
+.theme-day .bg-emerald-500\/15 {
+  background-color: rgba(16, 185, 129, 0.15) !important;
+}
+
+.theme-day .border-emerald-500\/25,
+.theme-day .border-emerald-500\/40,
+.theme-day .border-emerald-500\/35 {
+  border-color: rgba(4, 120, 87, 0.25) !important;
+}
+
+.theme-day .text-rose-300 {
+  color: #991b1b !important;
+}
+
+.theme-day .text-amber-100 {
+  color: #3f1e10 !important;
+}
+
+.theme-day .text-lime-400 {
+  color: #166534 !important;
+}
+
+/* Header style override */
+.theme-day header {
+  background-color: #f4f6f4 !important;
+  border-bottom-color: var(--border-color) !important;
+}
+
+.theme-day header .text-white {
+  color: var(--text-primary) !important;
+}
+
+.theme-day header .bg-white\/\[0\.03\] {
+  background-color: var(--bg-card-hover) !important;
+}
+
+/* Borders and lines */
+.theme-day .border-white\/\[0\.06\],
+.theme-day .border-white\/\[0\.04\],
+.theme-day .border-white\/\[0\.08\],
+.theme-day .border-white\/0\.06,
+.theme-day .border-white\/0\.04,
+.theme-day hr {
+  border-color: var(--border-color) !important;
+}
+
+/* Chat bubbes, timeline tracks and list tags */
+.theme-day .bg-emerald-500\/5 {
+  background-color: #edf5ed !important;
+}
+
+.theme-day .border-emerald-500\/15 {
+  border-color: rgba(16, 185, 129, 0.3) !important;
+}
+
+.theme-day .bg-white\/\[0\.01\] {
+  background-color: #edf2ed !important;
+}
+
+/* Clean background for specific charts & sliders */
+.theme-day .bg-black\/40 {
+  background-color: #e5ebe5 !important;
+}
+
